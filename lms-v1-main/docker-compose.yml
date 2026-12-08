@@ -14,7 +14,7 @@ services:
     #   - local-db-data:/var/lib/postgresql/data
 
   api-server:
-    image: IMAGE1
+    image: image1
     build: api/
     environment:
       - MODE=local
@@ -27,7 +27,7 @@ services:
       - local-db
 
   web-server:
-    image: IMAGE2
+    image: image2
     build: webapp/
     environment:
       - MODE=local
