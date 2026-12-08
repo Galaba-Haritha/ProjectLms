@@ -14,7 +14,7 @@ services:
     #   - local-db-data:/var/lib/postgresql/data
 
   api-server:
-    image: lms-public-api
+    image: new-repo
     build: api/
     environment:
       - MODE=local
@@ -27,7 +27,7 @@ services:
       - local-db
 
   web-server:
-    image: lms-web
+    image: new-repo2
     build: webapp/
     environment:
       - MODE=local
